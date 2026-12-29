@@ -1,5 +1,9 @@
 # Awesome Gamification Agent Skills
 
+<p align="center">
+  <img src="assets/readme/hero.webp" width="100%" alt="Mini Frank, two designers and two robots arrange the rooms of a scale model">
+</p>
+
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Stars](https://img.shields.io/github/stars/frankxai/awesome-gamification-agent-skills?style=flat)](https://github.com/frankxai/awesome-gamification-agent-skills) [![Last commit](https://img.shields.io/github/last-commit/frankxai/awesome-gamification-agent-skills?style=flat)](https://github.com/frankxai/awesome-gamification-agent-skills/commits/main)
 
 > Web-first resources for ethical progression systems, game-state design, multiplayer coordination, and agent-assisted playtesting.
