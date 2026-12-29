@@ -149,7 +149,7 @@ Agent version:
 
 - Warframe Mastery Ranks Guide: https://www.warframe.com/en/news/mastery-ranks-guide
 - EVE Online Updates To Skill Training: https://www.eveonline.com/news/view/updates-to-skill-training
-- RuneScape Skills: https://www.runescape.com/game-guide/skills
+- RuneScape Skills (archived copy; the original page is gone): https://web.archive.org/web/20251231092438/https://www.runescape.com/game-guide/skills
 - Final Fantasy XIV game/classes/jobs page: https://na.finalfantasyxiv.com/a_realm_reborn/game/
 - Destiny 2 Guardian Ranks: https://help.bungie.net/hc/en-us/articles/19985032189972-Guardian-Ranks
 - Fortnite Battle Pass support: https://www.epicgames.com/help/c-202300000001636/c-5719350646299/a202300000013265
