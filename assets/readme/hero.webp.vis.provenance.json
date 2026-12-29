@@ -1,0 +1,23 @@
+{
+  "$schema": "https://frankx.ai/schemas/vis-provenance-sidecar.schema.json",
+  "asset_id": "awesome-gamification-agent-skills-readme-hero",
+  "image_path": "assets/readme/hero.webp",
+  "source_method": "crop-of-existing-generated-image",
+  "provider": "OpenAI",
+  "model": "ChatGPT image generation (exact model not recorded in the export)",
+  "prompt": null,
+  "prompt_note": "Not recovered. The image comes from the owner's ChatGPT export of 2026-11-28.",
+  "source_sha256": "9c8c7b5a1eebb131f26afd62f41a345d86cdba699722667ac24b55761c365d85",
+  "sha256": "89efa55c37efa7d47d22bacb9bb182cb756e9d3f2f23e1be0c3a99e9319e25ef",
+  "alt": "Mini Frank, two designers and two robots arrange the rooms of a scale model",
+  "viewport": {
+    "width": 1600,
+    "height": 720
+  },
+  "rights_status": "generated-owned",
+  "rights": "All rights reserved, Frank Riemer. Not covered by the repository license. See assets/readme/NOTICE.md",
+  "agent": {
+    "coding_agent": "claude-code"
+  },
+  "timestamp": "2026-12-29T00:00:00Z"
+}
